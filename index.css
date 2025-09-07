@@ -1,0 +1,328 @@
+
+@media(max-width: 768px){
+
+.niy{
+  width: 20%;
+  background-color: white;
+  border: none;
+}
+
+.niy:hover{
+  background-color: aqua;
+}
+
+
+.uytt{
+  margin-bottom: 40px;
+  margin-left: -80px;
+}
+
+.wedsaq h5{
+  
+  margin-left: 87px;
+}
+
+.yt-6 button{
+  border: none;
+  background-color: white;
+  color: black;
+  margin-top: -58px;
+  margin-left: 85px;
+}
+
+
+.wqe a{
+  margin-left: 87px;
+  font-size: 18px;
+}
+
+.wqe h3{
+  margin-top: 20px;
+  margin-left: 87px;
+  font-size: 18px;
+}
+
+.yt-7 button{
+margin-top: 40px;
+}
+
+.ttyt img {
+  margin-left: 50px;
+  margin-top: -10px;
+}
+
+.ttyt h2{
+  font-size: 16px;
+  margin-left: 50px;
+  margin-top: -25px;
+  color: blue;
+}
+
+.wst{
+  margin-left: 196px;
+  margin-top: -35px;
+}
+
+.la1 h5{
+  margin-left: 30px;
+  margin-top: 10px;
+  font-family: cursive;
+}
+
+.la1 img{
+  margin-top: 10px;
+  margin-left: 163px;
+  box-shadow: 10px 10px;
+}
+
+.la1 h4{
+  margin-left: 18px;
+  margin-top: -150px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.la1 h6{
+  margin-left: 10px;
+  margin-top: 17px;
+  font-weight: light;
+  font-size: 10px;
+  line-height: 12px;
+}
+
+.wsrt{
+  margin-left: 15px;
+  margin-top: 56px;
+  display: flex;
+  gap: 110px;
+}
+
+.tred h5{
+  font-size: 13px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.wsrt button{
+  margin-top: -5px;
+  margin-left: -10px;
+  font-size: 12px;
+  border: none;
+  width: 89%;
+  color: black;
+  background-color: ;
+}
+
+
+.tred-1 button{
+  margin-right: -40px;
+}
+
+
+.tred-1 h5{
+  margin-left: 20px;
+  margin-top: -10px;
+  font-size: 13px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.diy a{
+  text-decoration: none;
+}
+
+.diy h3{
+  margin-top: 30px;
+  font-size: 15px;
+}
+
+.poiu{
+  margin-top: 20px;
+  border: 1px solid;
+  }
+
+  .qr-1{
+    gap: 30px;
+  display: grid;
+  margin-top: 20px;
+  grid-template-columns: 1fr 1fr;
+  margin-left: 26px;
+  }
+
+  .kwrw button{
+    margin-top: 20px;
+    margin-left: 7px;
+    width: 187%;
+    height: 8vh;
+    background-color: brown;
+    border: none;
+  }
+
+  .kwrw a{
+    text-decoration: none;
+    color: burlywood;
+  }
+
+  .kwrw img{
+    margin-left: 20px;
+  }
+
+  .waxs button{
+    width: 100%;
+    height: 8vh;
+    margin-top: 7%;
+    background-color: brown;
+  }
+
+  .waxs a{
+    text-decoration: none;
+    color: white;
+  }
+
+  .container{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: violet;
+    border:1px solid;
+    border: none;
+  }
+
+  .email input{
+    width: 100%;
+  }
+
+  .email button{
+    background-color: brown;
+    color: white;
+    margin-top: 10px;
+    width: 100%;
+    height: 8vh;
+  }
+
+  .Word{
+    margin-top: 170px;
+    margin-left: 10px;
+  }
+
+  .Word h1{
+    font-size: 20px;
+    margin-top: -40px;
+    margin-left: 70px;
+  
+    }
+  .Word img{
+    margin-top: 50px;
+    height: 115vh;
+    margin-left: -50px;
+  }
+
+
+}
+
+
+@media(max-width: 1024px){
+
+
+  #htr{
+    background-color: white;
+    border: none;
+    width: 10%;
+  }
+
+  #htr:hover{
+    background-color: aqua;
+  }
+
+  #htr img{
+   width: 20px;
+  }
+
+#wwqv img{
+  margin-left: 46px;
+  margin-top: -56px;
+  width: 6%;
+}
+
+#wwqv h2{
+  font-size: 14px;
+  margin-top: -45px;
+  margin-left: 129px;
+}
+
+
+#aiyt img{
+  width: 44%;
+  margin-left: -40px;
+  margin-top: -40px;
+}
+
+#ooiu h5{
+  text-align: center;
+}
+
+#ooiu img{
+  margin-top: 35px;
+  margin-left: 192px;
+  box-shadow: 10px 10px;
+}
+
+#ooiu h4{
+  margin-left: 10px;
+  font-size: 17px;
+  margin-top: -180px;
+}
+
+#ooiu h6{
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1.9em;
+  margin-left: 10px;
+}
+
+#vver h5{
+  margin-left: 250px;
+  margin-top: 40px;
+}
+
+#iyt h5{
+  margin-left: 10px;
+  font-size: 15px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+#iyt h2{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 15px;
+  color: white;
+  margin-left: -6px;
+}
+
+#iyt button{
+  width: 99%;
+  height: 8vh;
+  background-color: brown;
+}
+
+#srset h5{
+  margin-left: 220px;
+  margin-top: -67px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 15px;
+}
+
+#srset button{
+  margin-left: 189px;
+  margin-top: -4px;
+  width: 36%;
+  height: 8vh;
+  background-color: chartreuse;
+}
+
+#deswq2{
+  margin-left: 274px;
+  margin-right: 0px;
+  position: relative;
+  margin-top: -173.6%;
+  box-shadow: 10px 10px 10px 10px;
+  
+}
+
+}
